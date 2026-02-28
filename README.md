@@ -87,6 +87,18 @@ El script genera **12 visualizaciones profesionales** que incluyen:
 - Mapa de correlaciones
 - Dashboard resumen completo
 
+## 📂 Fuente de Datos
+
+El dataset utilizado es el famoso **Titanic Dataset**, proporcionado por [Kaggle](https://www.kaggle.com/competitions/titanic) y alojado en el repositorio de [Data Science Dojo](https://github.com/datasciencedojo/datasets).
+
+- **Enlace directo:** [titanic.csv](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv)
+- **Registros:** 891 pasajeros
+- **Variables:** 12 (nombre, edad, sexo, clase, tarifa, supervivencia, etc.)
+
+## ⚠️ Disclaimer
+
+> Este proyecto fue desarrollado **exclusivamente con fines educativos y de aprendizaje** como parte de un portafolio de ciencia de datos. Los datos utilizados son de dominio público y no se utilizan con fines comerciales. Los análisis y conclusiones presentados son ejercicios académicos y no representan asesoría profesional de ningún tipo.
+
 ## 👤 Autor
 
 **Cesar Vera**
